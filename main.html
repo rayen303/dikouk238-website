@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>صفحتي المتطورة</title>
+
+  <style>
+    body {
+      background-color: #121212; /* لون خلفية غامق */
+      color: #e0e0e0; /* لون النص */
+      font-family: "Segoe UI", sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #00bcd4; /* لون أزرق سماوي */
+    }
+
+    img {
+      width: 300px;
+      border-radius: 10px;
+      margin-top: 10px;
+      box-shadow: 0 0 10px #00bcd4;
+    }
+
+    a {
+      color: #2196f3; /* الرابط باللون الأزرق */
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    button {
+      background-color: #1e1e1e;
+      color: #00bcd4;
+      border: 2px solid #00bcd4;
+      padding: 10px 20px;
+      border-radius: 8px;
+      margin: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: all 0.3s;
+    }
+
+    button:hover {
+      background-color: #00bcd4;
+      color: #1e1e1e;
+    }
+
+    .tab {
+      display: none;
+      background-color: #1a1a1a;
+      border-radius: 10px;
+      padding: 15px;
+      margin-top: 10px;
+    }
+
+    .tab.active {
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>🌟 مرحبًا بك في صفحتي المتطورة 🌟</h1>
+  <p>أنا أتعلم HTML5 وأضيف ميزات جديدة خطوة بخطوة.</p>
+
+  <!-- 🔹 الصورة مع الرابط -->
+  <a href="https://www.youtube.com" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="صورة يوتيوب">
+  </a>
+  <p>اضغط على الصورة للذهاب إلى يوتيوب في نافذة جديدة.</p>
+
+  <!-- 🔹 الأزرار -->
+  <div class="buttons">
+    <button onclick="openTab('tab1')">التبويب الأول</button>
+    <button onclick="openTab('tab2')">التبويب الثاني</button>
+    <button onclick="openTab('tab3')">التبويب الثالث</button>
+  </div>
+
+  <!-- 🔹 محتوى التبويبات -->
+  <div id="tab1" class="tab">
+    <h2>التبويب الأول</h2>
+    <p>هذا هو المحتوى الخاص بالتبويب الأول.</p>
+  </div>
+
+  <div id="tab2" class="tab">
+    <h2>التبويب الثاني</h2>
+    <p>هذا هو المحتوى الخاص بالتبويب الثاني.</p>
+  </div>
+
+  <div id="tab3" class="tab">
+    <h2>التبويب الثالث</h2>
+    <p>هذا هو المحتوى الخاص بالتبويب الثالث.</p>
+  </div>
+
+  <!-- 🔹 كود الجافاسكربت لتبديل التبويبات -->
+  <script>
+    function openTab(tabId) {
+      // إخفاء جميع التبويبات
+      const tabs = document.querySelectorAll('.tab');
+      tabs.forEach(tab => tab.classList.remove('active'));
+
+      // إظهار التبويب المطلوب
+      document.getElementById(tabId).classList.add('active');
+    }
+  </script>
+</body>
+</html>
